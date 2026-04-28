@@ -1,13 +1,12 @@
 function comprar() {
     let tipoIngresso = document.getElementById('tipo-ingresso').value;
-    let ingresso = tipoIngresso;
-    
+    let qtd = document.getElementById('qtd').value;
 
-    let quantidadePista = document.getElementById('qtd-pista');
-    let quantidadeSuperior = document.getElementById('qtd-superior');
-    let quantidadeInferior = document.getElementsById('qtd-inferior');
+    let quantidadeIngresso = document.getElementById(`qtd-${tipoIngresso}`).value;
+    alert(quantidadeIngresso);
 
-    if (quantidadeInferior||quantidadePista||quantidadeSuperior < 0) {
+
+    if (quantidadeIngresso < 0) {
         alert('Esse tipo de ingresso já se encontra esgotado!!');
         return
     }
